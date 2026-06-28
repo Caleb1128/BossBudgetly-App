@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914336401042",
+    "project_id": "prog7313-poe-1dae3",
+    "storage_bucket": "prog7313-poe-1dae3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914336401042:android:55be28c4fe47c8e072084b",
+        "android_client_info": {
+          "package_name": "com.example.prog7313_poe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFI4BWMA5ghKiM5Fh_NMsB-ry8OXl3FAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

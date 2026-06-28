@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">PROG7313_POE</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Email</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up_prompt">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="placeholder_name">Name</string>
+    <string name="placeholder_limit">R 0.00</string>
+    <string name="format_total">Total\nR%1$.0f</string>
+    <string name="format_spent">Spent\nR%1$.0f</string>
+    <string name="format_left">Left\nR%1$.0f</string>
+    <string name="format_used_amount">R%.0f used</string>
+    <string name="format_percent_used">%d%% used</string>
+    <string name="over_budget">Over budget!</string>
+
+    <string name="stat_spent_format">Spent\nR %1$s</string>
+    <string name="stat_income_format">Income\nR %1$s</string>
+    <string name="stat_net_plus_format">Net\n+R %1$s</string>
+    <string name="stat_net_minus_format">Net\n-R %1$s</string>
+    <string name="stat_transactions_format">Transactions\n%1$d</string>
+    <string name="empty_categories_hint">No categories yet — create one to see budget progress.</string>
+    <string name="budget_spent_format">R %1$s / R %2$s (%3$d%%)</string>
+    <string name="no_expenses_period">No expenses in this period</string>
+    <string name="no_transactions_period">No transactions in this period</string>
+    <string name="chart_center_text">Spend\nby Category</string>
+    <string name="trend_daily_format">R %1$s</string>
+</resources>
